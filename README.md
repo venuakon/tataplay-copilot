@@ -1,1 +1,0 @@
-# tataplay-copilot
